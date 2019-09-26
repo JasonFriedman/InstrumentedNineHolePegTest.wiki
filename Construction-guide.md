@@ -48,9 +48,9 @@ Use female to female jumper cables to make the connections from the LEDs / diode
 |A10|Pin 19 via 3.3kΩ AND Diode Shrouded header 3, pin 1|
 |A11|Pin 20 via 3.3kΩ AND Diode Shrouded header 3, pin 3|
 |A12|Pin 21 via 3.3kΩ AND Diode Shrouded header 3, pin 4|
-|A13|Pin 32 via 3.3kΩ AND Diode Shrouded header 3, pin 7|
-|A14|Pin 34 via 3.3kΩ AND Diode Shrouded header 3, pin 9|
-|A15|Pin 36 via 3.3kΩ AND Multiplexer SIG|
+|A13|Pin 36 via 3.3kΩ AND Diode Shrouded header 3, pin 7|
+|A14|Pin 38 via 3.3kΩ AND Diode Shrouded header 3, pin 9|
+|A15|Pin 40 via 3.3kΩ AND Multiplexer SIG|
 |25|LED shrouded header 1, pin 1|
 |27|LED shrouded header 1, pin 9|
 |29|LED shrouded header 2, pin 7|
@@ -78,7 +78,7 @@ connected to ground, not the cathode (as for the LEDs)
 
 |Side 1|Side 2|
 |---|---|
-|Led 21 cathode|via 300Ω to common ground|
+|Led 21 cathode|via 330Ω to common ground|
 |Diode 21 anode|common ground|
 |LED shrouded header 1, pin 2|LED shrouded header 1, pin 3|
 |LED shrouded header 1, pin 4|LED shrouded header 1, pin 5|
