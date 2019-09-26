@@ -6,6 +6,7 @@ Additional tools needed:
 * Hot glue
 * Soldering iron
 * Crimper (optional)
+* Hot air device (optional)
 
 # Step 2: Connect the LEDs and diodes
 
@@ -25,7 +26,10 @@ See the fritzing diagram for details on how to wire up the arduino, also listed 
 
 The common ground can be made from the breakaway headers - solder together all the pins
 
-To prevent short circuits, I recommend using heat shrink over the resistors
+For the analog pins (A0-15), you need to connect two wires to the pin, as noted below: Take a male crimp pin, and connect to it the appropriate wire AND one end of a 3.3kΩ resistor. Add heat shrink wrap to cover the resistor (and shrink-heat it using hot air or soldering iron). At the other end of the resistor, solder or crimp another male crimp pin. Connect the side with the two connections to the analog pin, and the other end of the resistor to the appropriate digital pin (see the table). On the other end of the wires, connect female crimp pins, to connect to the appropriate pins on the shrouded header.
+
+To wire the LEDs to the arduino, use female-male jumper cables.
+Use female to female jumper cables to make the connections from the LEDs / diodes to the common ground.
 
 |Arduino pin|Connect location|
 |---|---|
@@ -74,7 +78,7 @@ connected to ground, not the cathode (as for the LEDs)
 
 |Side 1|Side 2|
 |---|---|
-|Led 21 cathode|via 220Ω to common ground|
+|Led 21 cathode|via 300Ω to common ground|
 |Diode 21 anode|common ground|
 |LED shrouded header 1, pin 2|LED shrouded header 1, pin 3|
 |LED shrouded header 1, pin 4|LED shrouded header 1, pin 5|
