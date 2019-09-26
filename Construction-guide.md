@@ -29,13 +29,25 @@ The common ground can be made from the breakaway headers - solder together all t
 |---|---|
 |5V |VCC (multiplexer)|
 |GND|Common ground|
-|A0| |
-|A0| |
-|A0| |
-|A0| |
-|A0| |
-|A0| |
-|A0| |
+|A0|Pin 7 via 3.3kΩ AND Shrouded header 1, pin 1|
+|A1|Pin 6 via 3.3kΩ AND Shrouded header 1, pin 3|
+|A2|Pin 5 via 3.3kΩ AND Shrouded header 1, pin 5|
+|A3|Pin 4 via 3.3kΩ AND Shrouded header 1, pin 7|
+|A4|Pin 3 via 3.3kΩ AND Shrouded header 1, pin 9|
+|A5|Pin 14 via 3.3kΩ AND Shrouded header 2, pin 1|
+|A6|Pin 15 via 3.3kΩ AND Shrouded header 2, pin 3|
+|A7|Pin 16 via 3.3kΩ AND Shrouded header 2, pin 5|
+|A8|Pin 17 via 3.3kΩ AND Shrouded header 2, pin 7|
+|A9|Pin 18 via 3.3kΩ AND Shrouded header 2, pin 9|
+|A10|Pin 19 via 3.3kΩ AND Shrouded header 3, pin 1|
+|A11|Pin 20 via 3.3kΩ AND Shrouded header 3, pin 3|
+|A12|Pin 21 via 3.3kΩ AND Shrouded header 3, pin 4|
+|A13|Pin 32 via 3.3kΩ AND Shrouded header 3, pin 7|
+|A14|Pin 34 via 3.3kΩ AND Shrouded header 3, pin 9|
+|A15|Pin 36 via 3.3kΩ AND Multiplexer SIG|
+
+
+
 
 
 # Step 3: Place the pieces in the case 
