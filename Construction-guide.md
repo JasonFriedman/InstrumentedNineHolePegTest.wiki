@@ -22,7 +22,9 @@ A similar procedure should be performed for the diodes. Diode 21 should also jus
 
 # Step 3: Wire up the arduino
 
-See the fritzing diagram for details on how to wire up the arduino, also listed below.
+See the [fritzing](https://github.com/JasonFriedman/InstrumentedNineHolePegTest/blob/master/NHPT.fzz?raw=true) diagram for details on how to wire up the arduino, also listed below.
+
+![wiring diagram from fritzing](/JasonFriedman/InstrumentedNineHolePegTest/blob/master/images/NHPT_bb.png?raw=true)
 
 The common ground can be made from the breakaway headers - solder together all the pins
 
