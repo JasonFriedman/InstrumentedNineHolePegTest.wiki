@@ -69,12 +69,13 @@ To prevent short circuits, I recommend using heat shrink over the resistors
 |C4|Diode Shrouded header 4, pin 9|
 |C5|Diode 21 anode|
 
-And the other connections:
+And the other connections. Note that for the diodes, the ANODE should be
+connected to ground, not the cathode (as for the LEDs)
 
 |Side 1|Side 2|
 |---|---|
 |Led 21 cathode|via 220Ω to common ground|
-|Diode 21 cathode|common ground|
+|Diode 21 anode|common ground|
 |LED shrouded header 1, pin 2|LED shrouded header 1, pin 3|
 |LED shrouded header 1, pin 4|LED shrouded header 1, pin 5|
 |LED shrouded header 1, pin 6|LED shrouded header 1, pin 7|
@@ -90,7 +91,30 @@ And the other connections:
 |LED shrouded header 3, pin 6|LED shrouded header 3, pin 7|
 |LED shrouded header 3, pin 8|LED shrouded header 3, pin 9|
 |LED shrouded header 3, pin 10|LED shrouded header 4, pin 1|
-
+|LED shrouded header 4, pin 2|common ground|
+|LED shrouded header 4, pin 4|LED shrouded header 4, pin 5|
+|LED shrouded header 4, pin 6|LED shrouded header 4, pin 7|
+|LED shrouded header 4, pin 8|LED shrouded header 4, pin 9|
+|diode shrouded header 1, pin 2|common ground|
+|diode shrouded header 1, pin 4|common ground|
+|diode shrouded header 1, pin 6|common ground|
+|diode shrouded header 1, pin 8|common ground|
+|diode shrouded header 1, pin 10|common ground|
+|diode shrouded header 2, pin 2|common ground|
+|diode shrouded header 2, pin 4|common ground|
+|diode shrouded header 2, pin 6|common ground|
+|diode shrouded header 2, pin 8|common ground|
+|diode shrouded header 2, pin 10|common ground|
+|diode shrouded header 3, pin 2|common ground|
+|diode shrouded header 3, pin 4|common ground|
+|diode shrouded header 3, pin 6|common ground|
+|diode shrouded header 3, pin 8|common ground|
+|diode shrouded header 3, pin 10|common ground|
+|diode shrouded header 4, pin 2|common ground|
+|diode shrouded header 4, pin 4|common ground|
+|diode shrouded header 4, pin 6|common ground|
+|diode shrouded header 4, pin 8|common ground|
+|diode shrouded header 4, pin 10|common ground|
 
 # Step 3: Place the pieces in the case 
 ![3D printed Base of the NHPT case](/JasonFriedman/InstrumentedNineHolePegTest/blob/master/images/base.png)
