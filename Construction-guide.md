@@ -25,29 +25,71 @@ See the fritzing diagram for details on how to wire up the arduino, also listed 
 
 The common ground can be made from the breakaway headers - solder together all the pins
 
+To prevent short circuits, I recommend using heat shrink over the resistors
+
 |Arduino pin|Connect location|
 |---|---|
 |5V |VCC (multiplexer)|
 |GND|Common ground|
-|A0|Pin 7 via 3.3kΩ AND Shrouded header 1, pin 1|
-|A1|Pin 6 via 3.3kΩ AND Shrouded header 1, pin 3|
-|A2|Pin 5 via 3.3kΩ AND Shrouded header 1, pin 5|
-|A3|Pin 4 via 3.3kΩ AND Shrouded header 1, pin 7|
-|A4|Pin 3 via 3.3kΩ AND Shrouded header 1, pin 9|
-|A5|Pin 14 via 3.3kΩ AND Shrouded header 2, pin 1|
-|A6|Pin 15 via 3.3kΩ AND Shrouded header 2, pin 3|
-|A7|Pin 16 via 3.3kΩ AND Shrouded header 2, pin 5|
-|A8|Pin 17 via 3.3kΩ AND Shrouded header 2, pin 7|
-|A9|Pin 18 via 3.3kΩ AND Shrouded header 2, pin 9|
-|A10|Pin 19 via 3.3kΩ AND Shrouded header 3, pin 1|
-|A11|Pin 20 via 3.3kΩ AND Shrouded header 3, pin 3|
-|A12|Pin 21 via 3.3kΩ AND Shrouded header 3, pin 4|
-|A13|Pin 32 via 3.3kΩ AND Shrouded header 3, pin 7|
-|A14|Pin 34 via 3.3kΩ AND Shrouded header 3, pin 9|
+|A0|Pin 7 via 3.3kΩ AND Diode Shrouded header 1, pin 1|
+|A1|Pin 6 via 3.3kΩ AND Diode Shrouded header 1, pin 3|
+|A2|Pin 5 via 3.3kΩ AND Diode Shrouded header 1, pin 5|
+|A3|Pin 4 via 3.3kΩ AND Diode Shrouded header 1, pin 7|
+|A4|Pin 3 via 3.3kΩ AND Diode Shrouded header 1, pin 9|
+|A5|Pin 14 via 3.3kΩ AND DiodeShrouded header 2, pin 1|
+|A6|Pin 15 via 3.3kΩ AND Diode Shrouded header 2, pin 3|
+|A7|Pin 16 via 3.3kΩ AND Diode Shrouded header 2, pin 5|
+|A8|Pin 17 via 3.3kΩ AND Diode Shrouded header 2, pin 7|
+|A9|Pin 18 via 3.3kΩ AND Diode Shrouded header 2, pin 9|
+|A10|Pin 19 via 3.3kΩ AND Diode Shrouded header 3, pin 1|
+|A11|Pin 20 via 3.3kΩ AND Diode Shrouded header 3, pin 3|
+|A12|Pin 21 via 3.3kΩ AND Diode Shrouded header 3, pin 4|
+|A13|Pin 32 via 3.3kΩ AND Diode Shrouded header 3, pin 7|
+|A14|Pin 34 via 3.3kΩ AND Diode Shrouded header 3, pin 9|
 |A15|Pin 36 via 3.3kΩ AND Multiplexer SIG|
+|25|LED shrouded header 1, pin 1|
+|27|LED shrouded header 1, pin 9|
+|29|LED shrouded header 2, pin 7|
+|31|LED shrouded header 3, pin 5|
+|33|LED shrouded header 4, pin 3|
+|35|Led 21 anode|
+|37| Multiplexer S0 |
+|39| Multiplexer S1 |
+|41| Multiplexer S2 |
+|43| Multiplexer S3 |
 
+|Multiplexer pin|Connect location|
+|---|---|
+|EN|Common ground|
+|GND|Common ground|
+|C0|Diode Shrouded header 4, pin 1|
+|C1|Diode Shrouded header 4, pin 3|
+|C2|Diode Shrouded header 4, pin 5|
+|C3|Diode Shrouded header 4, pin 7|
+|C4|Diode Shrouded header 4, pin 9|
+|C5|Diode 21 anode|
 
+And the other connections:
 
+|Side 1|Side 2|
+|---|---|
+|Led 21 cathode|via 220Ω to common ground|
+|Diode 21 cathode|common ground|
+|LED shrouded header 1, pin 2|LED shrouded header 1, pin 3|
+|LED shrouded header 1, pin 4|LED shrouded header 1, pin 5|
+|LED shrouded header 1, pin 6|LED shrouded header 1, pin 7|
+|LED shrouded header 1, pin 8|common ground|
+|LED shrouded header 1, pin 10|LED shrouded header 2, pin 1|
+|LED shrouded header 2, pin 2|LED shrouded header 2, pin 3|
+|LED shrouded header 2, pin 4|LED shrouded header 2, pin 5|
+|LED shrouded header 2, pin 6|common ground|
+|LED shrouded header 2, pin 8|LED shrouded header 2, pin 9|
+|LED shrouded header 2, pin 10|LED shrouded header 3, pin 1|
+|LED shrouded header 3, pin 2|LED shrouded header 3, pin 3|
+|LED shrouded header 3, pin 4|common ground|
+|LED shrouded header 3, pin 6|LED shrouded header 3, pin 7|
+|LED shrouded header 3, pin 8|LED shrouded header 3, pin 9|
+|LED shrouded header 3, pin 10|LED shrouded header 4, pin 1|
 
 
 # Step 3: Place the pieces in the case 
