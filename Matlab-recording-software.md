@@ -14,4 +14,4 @@ The sensors in each of the holes are shown, as well as in the container. The rad
 
 Note that this software is for testing the setup, and does not record any data.
 
-A sample program for recording is provided here: : [testArduino](/JasonFriedman/InstrumentedNineHolePegTest/blob/master/matlab/testArduino.m). Note that this programs requires that you first install the [RepeatedMeausures](/JasonFriedman/RepeatedMeasures/) software
+A sample program for recording is provided here: [testArduino](/JasonFriedman/InstrumentedNineHolePegTest/blob/master/matlab/testArduino.m). Note that this programs requires that you first install the [RepeatedMeasures](/JasonFriedman/RepeatedMeasures/) software
